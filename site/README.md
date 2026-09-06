@@ -2,6 +2,10 @@
 
 日本語のCV・ポートフォリオページ。既存のCV原本を保持し、職歴、プロジェクト、技術領域、学歴、代表論文を掲載しています。
 
+公開ページ: https://kazukiminemura.github.io/cv/
+
+`master`へのサイト更新はGitHub ActionsからGitHub Pagesへ自動配置されます。`GITHUB_PAGES=true`で静的出力し、`node scripts/prepare-pages.mjs`で配信ファイルとリンクを検証します。通常のSites向けビルドは引き続き`npm run build`です。
+
 ## 編集
 
 - `app/cv-data.ts`: 職歴、プロジェクト、技術領域
@@ -23,4 +27,4 @@
 - LMNet: https://arxiv.org/abs/1805.04902
 - H.264/AVC論文: https://doi.org/10.1109/TCSVT.2016.2589742 。既存CVは2016年表記ですが、正式巻号は2017年、27(11)、2309–2321。https://research.monash.edu/en/publications/a-novel-sketch-attack-for-h264avc-format-compliant-encrypted-vide で確認。
 
-非公開プロジェクトのソースコード、個人の連絡先、会話原文は含めていません。Sitesは本人のみ閲覧できる初期設定で配置し、検索エンジン向けにもnoindexを設定しています。noindex自体はアクセス制限ではありません。一般公開する場合は、職歴の鮮度・実績の表現・非公開プロジェクトの紹介範囲を所有者が確認した上で公開範囲を変更してください。
+非公開プロジェクトのソースコード、個人の連絡先、会話原文は含めていません。最初のSites版は本人限定で配置しました。その後、所有者がGitHubリポジトリを公開に変更し、GitHub Pagesでの閲覧を求めたため、Pagesへの一般公開を追加しました。noindexを設定していますが、これはアクセス制限ではありません。

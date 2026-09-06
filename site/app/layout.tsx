@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     'Kazuki Minemuraの職歴・研究・開発実績。AI推論最適化、GPU/XPU、Computer Vision、AI PCアプリケーション開発。',
   robots: { index: false, follow: false },
-  icons: { icon: '/favicon.svg' },
+  icons: { icon: './favicon.svg' },
 };
 export default function RootLayout({
   children,

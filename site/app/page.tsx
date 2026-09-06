@@ -1,6 +1,8 @@
 import { ArrowUpRight, ArrowDown, Download } from 'lucide-react';
 import { experience, projects, skillGroups } from './cv-data';
 
+export const dynamic = 'force-static';
+
 export default function Home() {
   return (
     <>
@@ -150,7 +152,7 @@ export default function Home() {
               <br />
               研究・開発・顧客支援の経験。
             </p>
-            <a className="document-link" href="/KazukiMinemura_CV.pdf" download>
+            <a className="document-link" href="./KazukiMinemura_CV.pdf" download>
               <Download size={16} /> 英文CVをダウンロード
               <span>PDF · 既存文書</span>
             </a>
@@ -330,7 +332,7 @@ export default function Home() {
             職歴・学歴は本人作成CV、公開プロジェクトはGitHubのREADME、最近の開発活動は会話記録とローカル実装を参照。非公開プロジェクトは概要のみ掲載しています。研究論文の書誌情報は公開情報と照合しました。
           </p>
           <div className="sources-links">
-            <a href="/KazukiMinemura_CV.pdf" target="_blank" rel="noreferrer">
+            <a href="./KazukiMinemura_CV.pdf" target="_blank" rel="noreferrer">
               既存CV（PDF） <ArrowUpRight size={14} />
             </a>
             <a
